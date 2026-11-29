@@ -1,8 +1,10 @@
 ---
-import "../styles/global.css";
-import { Image } from "astro:assets";
-import portraitPicture from "../images/portrait-picture.jpg";
+import { Font, Image } from "astro:assets";
+
 import Analytics from "@vercel/analytics/astro";
+
+import "../styles/global.css";
+import portraitPicture from "../images/portrait-picture.jpg";
 ---
 
 <html lang="en">
@@ -20,6 +22,7 @@ import Analytics from "@vercel/analytics/astro";
     />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <Analytics />
+    <Font cssVariable="--font-montserrat" preload />
   </head>
   <body>
     <main class="pt-20 px-2 pb-4">
@@ -38,7 +41,7 @@ import Analytics from "@vercel/analytics/astro";
 
         <h1 class="text-5xl text-center font-medium mb-6">Johannes Obermair</h1>
 
-        <p class="text-2xl text-black/60 text-center mb-6">
+        <p class="text-2xl text-black/60 text-center text-balance mb-6">
           Software developer from Salzburg, Austria.
         </p>
 
